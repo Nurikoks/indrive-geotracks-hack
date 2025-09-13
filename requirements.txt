@@ -1,0 +1,11 @@
+pandas
+numpy
+pydeck
+streamlit
+h3
+h3pandas
+scikit-learn
+xgboost
+prophet
+pyarrow
+duckdb
